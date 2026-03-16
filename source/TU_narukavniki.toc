@@ -1,0 +1,37 @@
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\numberline {1}Технические требования}{5}{section.4}%
+\contentsline {subsection}{\numberline {1.1}Основные параметры и характеристики}{5}{subsection.5}%
+\contentsline {subsection}{\numberline {1.2}Конструктивные требования}{5}{subsection.13}%
+\contentsline {subsection}{\numberline {1.3}Требования к материалам}{6}{subsection.18}%
+\contentsline {subsection}{\numberline {1.4}Требования стойкости к климатическим воздействиям}{8}{subsection.27}%
+\contentsline {subsection}{\numberline {1.5}Требования безопасности}{8}{subsection.32}%
+\contentsline {subsection}{\numberline {1.6}Комплектность}{9}{subsection.37}%
+\contentsline {subsection}{\numberline {1.7}Маркировка}{9}{subsection.40}%
+\contentsline {subsubsection}{\numberline {1.7.1}Общие требования к маркировке}{9}{subsubsection.41}%
+\contentsline {subsubsection}{\numberline {1.7.2}Маркировка защитных свойств}{10}{subsubsection.60}%
+\contentsline {subsubsection}{\numberline {1.7.3}Предупреждения о химической стойкости}{11}{subsubsection.62}%
+\contentsline {subsubsection}{\numberline {1.7.4}Предупреждение о температурных ограничениях (для исполнения ПВХ)}{11}{subsubsection.65}%
+\contentsline {subsubsection}{\numberline {1.7.5}Вкладыш-памятка (инструкция по применению)}{12}{subsubsection.67}%
+\contentsline {subsubsection}{\numberline {1.7.6}Транспортная маркировка}{13}{subsubsection.81}%
+\contentsline {subsection}{\numberline {1.8}Упаковка}{13}{subsection.83}%
+\contentsline {section}{\numberline {2}Правила приёмки}{14}{section.90}%
+\contentsline {subsection}{\numberline {2.1}Общие положения}{14}{subsection.91}%
+\contentsline {subsection}{\numberline {2.2}Приёмо-сдаточные испытания}{14}{subsection.95}%
+\contentsline {subsection}{\numberline {2.3}Периодические испытания}{14}{subsection.103}%
+\contentsline {subsection}{\numberline {2.4}Квалификационные испытания}{15}{subsection.110}%
+\contentsline {section}{\numberline {3}Методы испытаний}{16}{section.112}%
+\contentsline {subsection}{\numberline {3.1}Общие положения}{16}{subsection.113}%
+\contentsline {subsection}{\numberline {3.2}Проверка внешнего вида}{16}{subsection.116}%
+\contentsline {subsection}{\numberline {3.3}Проверка размеров}{16}{subsection.118}%
+\contentsline {subsection}{\numberline {3.4}Проверка толщины материала}{17}{subsection.120}%
+\contentsline {subsection}{\numberline {3.5}Проверка водонепроницаемости}{17}{subsection.122}%
+\contentsline {subsection}{\numberline {3.6}Проверка прочности шва}{17}{subsection.124}%
+\contentsline {subsection}{\numberline {3.7}Проверка химической стойкости}{17}{subsection.126}%
+\contentsline {subsection}{\numberline {3.8}Проверка функциональности при низкой температуре}{18}{subsection.128}%
+\contentsline {subsection}{\numberline {3.9}Проверка маркировки}{18}{subsection.133}%
+\contentsline {section}{\numberline {4}Указания по эксплуатации, хранению, транспортированию и утилизации}{19}{section.135}%
+\contentsline {subsection}{\numberline {4.1}Указания по эксплуатации}{19}{subsection.136}%
+\contentsline {subsection}{\numberline {4.2}Хранение и транспортирование}{20}{subsection.146}%
+\contentsline {subsection}{\numberline {4.3}Утилизация}{20}{subsection.152}%
+\contentsline {section}{\numberline {5}Гарантии изготовителя}{21}{section.155}%
+\contentsline {section}{{\cyrillictext \CYRP \cyrr \cyri \cyrl \cyro \cyrzh \cyre \cyrn \cyri \cyre }\ \CYRA \ (Обязательное) \normalfont Ссылочные нормативные документы}{22}{appendix.160}%
